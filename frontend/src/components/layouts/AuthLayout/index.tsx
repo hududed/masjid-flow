@@ -1,9 +1,4 @@
-import {Navigate, Outlet, useLocation} from "react-router";
-import classes from "./Auth.module.scss";
-import {t} from "@lingui/macro";
-import {useGetMe} from "../../../queries/useGetMe.ts";
-import {PoweredByFooter} from "../../common/PoweredByFooter";
-import {LanguageSwitcher} from "../../common/LanguageSwitcher";
+import { t } from "@lingui/macro";
 import {
     IconBuildingStore,
     IconChartBar,
@@ -16,9 +11,14 @@ import {
     IconTicket,
     IconWebhook
 } from '@tabler/icons-react';
-import {useMemo} from "react";
+import { useMemo } from "react";
+import { Navigate, Outlet, useLocation } from "react-router";
+import { useGetMe } from "../../../queries/useGetMe.ts";
 import { getConfig } from "../../../utilites/config.ts";
-import {isHiEvents} from "../../../utilites/helpers.ts";
+import { isHiEvents } from "../../../utilites/helpers.ts";
+import { LanguageSwitcher } from "../../common/LanguageSwitcher";
+import { PoweredByFooter } from "../../common/PoweredByFooter";
+import classes from "./Auth.module.scss";
 
 const RegisterFeatures = () => (
     <div className={classes.featureGrid}>
@@ -130,7 +130,7 @@ const AuthLayout = () => {
                 <div className={classes.leftPanel}>
                     <main className={classes.container}>
                         <div className={classes.logo}>
-                            <img src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.svg")} alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}/>
+                            <img src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.png")} alt={t`${getConfig("VITE_APP_NAME", "MasjidFlow")} logo`}/>
                         </div>
                         <div className={classes.wrapper}>
                             <Outlet/>

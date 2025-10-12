@@ -1,25 +1,25 @@
-import React, {FC, PropsWithChildren, useEffect} from "react";
-import {MantineProvider} from "@mantine/core";
-import {Notifications} from "@mantine/notifications";
-import {i18n} from "@lingui/core";
-import {I18nProvider} from "@lingui/react";
-import {ModalsProvider} from "@mantine/modals";
-import {HydrationBoundary, QueryClient, QueryClientProvider} from "@tanstack/react-query";
-import {Helmet, HelmetProvider} from "react-helmet-async";
-import {generateColors} from '@mantine/colors-generator';
+import { i18n } from "@lingui/core";
+import { I18nProvider } from "@lingui/react";
+import { generateColors } from '@mantine/colors-generator';
+import { MantineProvider } from "@mantine/core";
+import { ModalsProvider } from "@mantine/modals";
+import { Notifications } from "@mantine/notifications";
+import { HydrationBoundary, QueryClient, QueryClientProvider } from "@tanstack/react-query";
+import React, { FC, PropsWithChildren, useEffect } from "react";
+import { Helmet, HelmetProvider } from "react-helmet-async";
 
-import "@mantine/core/styles/global.css";
+import "@mantine/charts/styles.css";
 import "@mantine/core/styles.css";
+import "@mantine/core/styles/global.css";
+import '@mantine/dates/styles.css';
+import "@mantine/dropzone/styles.css";
 import "@mantine/notifications/styles.css";
 import "@mantine/tiptap/styles.css";
-import "@mantine/dropzone/styles.css";
-import '@mantine/dates/styles.css';
-import "@mantine/charts/styles.css";
+import { StartupChecks } from "./StartupChecks.tsx";
+import { ThirdPartyScripts } from "./components/common/ThirdPartyScripts";
 import "./styles/global.scss";
-import {isSsr} from "./utilites/helpers.ts";
-import {StartupChecks} from "./StartupChecks.tsx";
-import {ThirdPartyScripts} from "./components/common/ThirdPartyScripts";
-import {getConfig} from "./utilites/config.ts";
+import { getConfig } from "./utilites/config.ts";
+import { isSsr } from "./utilites/helpers.ts";
 
 declare global {
     interface Window {
@@ -79,7 +79,7 @@ export const App: FC<
                                 <ThirdPartyScripts/>
                                 <ModalsProvider>
                                     <Helmet>
-                                        <title>{getConfig("VITE_APP_NAME", "Hi.Events")}</title>
+                                        <title>{getConfig("VITE_APP_NAME", "MasjidFlow")}</title>
                                         <link rel="icon"
                                               type="image/svg+xml"
                                               href={getConfig("VITE_APP_FAVICON", "/favicon.svg")}

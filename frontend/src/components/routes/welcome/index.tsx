@@ -1,26 +1,26 @@
-import {useGetMe} from "../../../queries/useGetMe.ts";
-import {useGetOrganizers} from "../../../queries/useGetOrganizers.ts";
-import {t, Trans} from "@lingui/macro";
-import {Card} from "../../common/Card";
-import {Button, Center, Container, PinInput, Select, Stack, Text, TextInput} from "@mantine/core";
-import classes from "./Welcome.module.scss";
-import {useForm} from "@mantine/form";
-import {useDebouncedValue, useMediaQuery} from "@mantine/hooks";
-import {Event} from "../../../types.ts";
-import {useCreateEvent} from "../../../mutations/useCreateEvent.ts";
-import {NavLink, useNavigate} from "react-router";
-import {useEffect, useState} from "react";
-import {useGetEvents} from "../../../queries/useGetEvents.ts";
-import {LoadingContainer} from "../../common/LoadingContainer";
-import {OrganizerCreateForm} from "../../forms/OrganizerForm";
-import {useConfirmEmailWithCode} from "../../../mutations/useConfirmEmailWithCode.ts";
-import {useResendEmailConfirmation} from "../../../mutations/useResendEmailConfirmation.ts";
-import {IconClock, IconMailCheck, IconSparkles} from "@tabler/icons-react";
-import {showError, showSuccess} from "../../../utilites/notifications.tsx";
-import {DateTimePicker} from "@mantine/dates";
+import { t, Trans } from "@lingui/macro";
+import { Button, Center, Container, PinInput, Select, Stack, Text, TextInput } from "@mantine/core";
+import { DateTimePicker } from "@mantine/dates";
+import { useForm } from "@mantine/form";
+import { useDebouncedValue, useMediaQuery } from "@mantine/hooks";
+import { IconClock, IconMailCheck, IconSparkles } from "@tabler/icons-react";
 import dayjs from "dayjs";
-import {EventCategories} from "../../../constants/eventCategories.ts";
-import {getConfig} from "../../../utilites/config.ts";
+import { useEffect, useState } from "react";
+import { NavLink, useNavigate } from "react-router";
+import { EventCategories } from "../../../constants/eventCategories.ts";
+import { useConfirmEmailWithCode } from "../../../mutations/useConfirmEmailWithCode.ts";
+import { useCreateEvent } from "../../../mutations/useCreateEvent.ts";
+import { useResendEmailConfirmation } from "../../../mutations/useResendEmailConfirmation.ts";
+import { useGetEvents } from "../../../queries/useGetEvents.ts";
+import { useGetMe } from "../../../queries/useGetMe.ts";
+import { useGetOrganizers } from "../../../queries/useGetOrganizers.ts";
+import { Event } from "../../../types.ts";
+import { getConfig } from "../../../utilites/config.ts";
+import { showError, showSuccess } from "../../../utilites/notifications.tsx";
+import { Card } from "../../common/Card";
+import { LoadingContainer } from "../../common/LoadingContainer";
+import { OrganizerCreateForm } from "../../forms/OrganizerForm";
+import classes from "./Welcome.module.scss";
 
 export const CreateOrganizer = ({progressInfo}: {
     progressInfo?: { currentStep: number, totalSteps: number, progressPercentage: number }
@@ -347,7 +347,7 @@ export const CreateEvent = ({progressInfo}: {
                                 <TextInput
                                     {...form.getInputProps('title')}
                                     label={t`Event name`}
-                                    placeholder={t`Summer Music Festival 2025`}
+                                    placeholder={t`Eid Celebrations 2025`}
                                     size="lg"
                                     required
                                     disabled={eventMutation.isPending}
@@ -455,7 +455,7 @@ const Welcome = () => {
                     </div>
                     <h1 className={classes.welcomeTitle}>
                         <Trans>
-                            Welcome to {getConfig("VITE_APP_NAME", "Hi.Events")}, {userData?.first_name} 👋
+                            Welcome to {getConfig("VITE_APP_NAME", "MasjidFlow")}, {userData?.first_name} 👋
                         </Trans>
                     </h1>
                 </div>

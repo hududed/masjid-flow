@@ -1,9 +1,6 @@
-import {Event, QueryFilters} from "../../../../types.ts";
-import {useGetEvents} from "../../../../queries/useGetEvents.ts";
-import {EventCard} from "../../../common/EventCard";
-import {t, Trans} from "@lingui/macro";
-import {SearchBarWrapper} from "../../../common/SearchBar";
-import {Button, Menu, Modal, Skeleton} from "@mantine/core";
+import { t, Trans } from "@lingui/macro";
+import { Button, Menu, Modal, Skeleton } from "@mantine/core";
+import { useDisclosure } from "@mantine/hooks";
 import {
     IconArrowRight,
     IconBuilding,
@@ -12,20 +9,23 @@ import {
     IconPlus,
     IconUserPlus
 } from "@tabler/icons-react";
-import {ToolBar} from "../../../common/ToolBar";
-import {Pagination} from "../../../common/Pagination";
-import {useFilterQueryParamSync} from "../../../../hooks/useFilterQueryParamSync.ts";
-import {useDisclosure} from "@mantine/hooks";
-import {CreateEventModal} from "../../../modals/CreateEventModal";
-import {useGetOrganizers} from "../../../../queries/useGetOrganizers.ts";
-import {Navigate, useNavigate, useParams} from "react-router";
-import {CreateOrganizerModal} from "../../../modals/CreateOrganizerModal";
+import { useState } from "react";
+import { Navigate, useNavigate, useParams } from "react-router";
+import { useFilterQueryParamSync } from "../../../../hooks/useFilterQueryParamSync.ts";
+import { useGetEvents } from "../../../../queries/useGetEvents.ts";
+import { useGetOrganizers } from "../../../../queries/useGetOrganizers.ts";
+import { Event, QueryFilters } from "../../../../types.ts";
+import { getConfig } from "../../../../utilites/config.ts";
+import { getEventQueryFilters } from "../../../../utilites/eventsPageFiltersHelper.ts";
+import { EventCard } from "../../../common/EventCard";
+import { EventsDashboardStatusButtons } from "../../../common/EventsDashboardStatusButtons";
+import { NoEventsBlankSlate } from "../../../common/NoEventsBlankSlate";
+import { Pagination } from "../../../common/Pagination";
+import { SearchBarWrapper } from "../../../common/SearchBar";
+import { ToolBar } from "../../../common/ToolBar";
+import { CreateEventModal } from "../../../modals/CreateEventModal";
+import { CreateOrganizerModal } from "../../../modals/CreateOrganizerModal";
 import classes from "./Dashboard.module.scss";
-import {getEventQueryFilters} from "../../../../utilites/eventsPageFiltersHelper.ts";
-import {EventsDashboardStatusButtons} from "../../../common/EventsDashboardStatusButtons";
-import {NoEventsBlankSlate} from "../../../common/NoEventsBlankSlate";
-import {useState} from "react";
-import {getConfig} from "../../../../utilites/config.ts";
 
 const DashboardSkeleton = () => {
     return (
@@ -83,7 +83,7 @@ export function Dashboard() {
                 <div className={classes.headerContent}>
                     <h1 className={classes.pageTitle}>{getHeading()}</h1>
                     <p className={classes.welcomeMessage}>
-                        <Trans>Welcome to {getConfig('VITE_APP_NAME', 'Hi.Events')}, here's a listing of all your events</Trans>
+                        <Trans>Welcome to {getConfig('VITE_APP_NAME', 'MasjidFlow')}, here's a listing of all your events</Trans>
                     </p>
                 </div>
 

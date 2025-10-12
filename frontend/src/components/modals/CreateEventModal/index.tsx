@@ -1,20 +1,20 @@
-import {useFormErrorResponseHandler} from "../../../hooks/useFormErrorResponseHandler.tsx";
-import {useNavigate} from "react-router";
-import {useGetAccount} from "../../../queries/useGetAccount.ts";
-import {Event, GenericModalProps, IdParam, Organizer} from "../../../types.ts";
-import React, {useEffect, useState} from "react";
-import {t} from "@lingui/macro";
-import {Anchor, Button, Select, TextInput} from "@mantine/core";
-import {hasLength, useForm} from "@mantine/form";
-import {useCreateEvent} from "../../../mutations/useCreateEvent.ts";
-import {Editor} from "../../common/Editor";
-import {useGetOrganizers} from "../../../queries/useGetOrganizers.ts";
-import {IconCalendarEvent, IconSparkles, IconUsers, IconX} from "@tabler/icons-react";
-import classes from "./CreateEventModal.module.scss";
-import {OrganizerCreateForm} from "../../forms/OrganizerForm";
+import { t } from "@lingui/macro";
+import { Anchor, Button, Select, TextInput } from "@mantine/core";
+import { DateTimePicker } from "@mantine/dates";
+import { hasLength, useForm } from "@mantine/form";
+import { IconCalendarEvent, IconSparkles, IconUsers, IconX } from "@tabler/icons-react";
 import dayjs from "dayjs";
-import {DateTimePicker} from "@mantine/dates";
-import {EventCategories} from "../../../constants/eventCategories.ts";
+import { useEffect, useState } from "react";
+import { useNavigate } from "react-router";
+import { EventCategories } from "../../../constants/eventCategories.ts";
+import { useFormErrorResponseHandler } from "../../../hooks/useFormErrorResponseHandler.tsx";
+import { useCreateEvent } from "../../../mutations/useCreateEvent.ts";
+import { useGetAccount } from "../../../queries/useGetAccount.ts";
+import { useGetOrganizers } from "../../../queries/useGetOrganizers.ts";
+import { Event, GenericModalProps, IdParam, Organizer } from "../../../types.ts";
+import { Editor } from "../../common/Editor";
+import { OrganizerCreateForm } from "../../forms/OrganizerForm";
+import classes from "./CreateEventModal.module.scss";
 
 interface CreateEventModalProps extends GenericModalProps {
     organizerId?: IdParam;
@@ -174,7 +174,7 @@ export const CreateEventModal = ({onClose, organizerId}: CreateEventModalProps) 
                             <TextInput
                                 {...form.getInputProps('title')}
                                 label={t`Event Name`}
-                                placeholder={t`Summer Music Festival ${new Date().getFullYear()}`}
+                                placeholder={t`Eid Celebrations ${new Date().getFullYear()}`}
                                 required
                                 size="lg"
                                 leftSection={<IconSparkles size={18}/>}

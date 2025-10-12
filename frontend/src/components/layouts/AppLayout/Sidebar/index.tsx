@@ -1,13 +1,13 @@
-import React from "react";
-import {Badge, UnstyledButton, VisuallyHidden} from '@mantine/core';
-import {IconChevronLeft} from "@tabler/icons-react";
-import {t} from "@lingui/macro";
-import classes from './Sidebar.module.scss';
-import {NavItem} from "../types";
-import {NavLink} from "react-router";
+import { t } from "@lingui/macro";
+import { Badge, UnstyledButton, VisuallyHidden } from '@mantine/core';
+import { useMediaQuery } from "@mantine/hooks";
+import { IconChevronLeft } from "@tabler/icons-react";
 import classNames from "classnames";
-import {useMediaQuery} from "@mantine/hooks";
-import {getConfig} from "../../../../utilites/config.ts";
+import React from "react";
+import { NavLink } from "react-router";
+import { getConfig } from "../../../../utilites/config.ts";
+import { NavItem } from "../types";
+import classes from './Sidebar.module.scss';
 
 interface SidebarProps {
     sidebarOpen: boolean;
@@ -76,8 +76,8 @@ export const Sidebar: React.FC<SidebarProps> = ({
                 <NavLink to={`/manage/events`}>
                     <img
                         style={{maxWidth: '160px', margin: "10px auto"}}
-                        src={getConfig("VITE_APP_LOGO_LIGHT", "/logo-wide-white-text.svg")}
-                        alt={t`${getConfig("VITE_APP_NAME", "Hi.Events")} logo`}
+                        src={getConfig("VITE_APP_LOGO_LIGHT", "/logo-wide-white-text.png")}
+                        alt={t`${getConfig("VITE_APP_NAME", "MasjidFlow")} logo`}
                     />
                 </NavLink>
             </div>

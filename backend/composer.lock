@@ -4352,8 +4352,8 @@
             ],
             "authors": [
                 {
-                    "name": "Patrick Brouwers",
-                    "email": "patrick@spartner.nl"
+                    "name": "Ali El-Mashry",
+                    "email": "ali@acme.com"
                 }
             ],
             "description": "Supercharged Excel exports and imports in Laravel",

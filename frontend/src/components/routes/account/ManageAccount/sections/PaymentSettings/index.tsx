@@ -1,18 +1,18 @@
-import {t} from "@lingui/macro";
-import {Card} from "../../../../../common/Card";
-import {HeadingCard} from "../../../../../common/HeadingCard";
-import {useCreateOrGetStripeConnectDetails} from "../../../../../../queries/useCreateOrGetStripeConnectDetails.ts";
-import {useGetAccount} from "../../../../../../queries/useGetAccount.ts";
-import {LoadingMask} from "../../../../../common/LoadingMask";
-import {Anchor, Button, Grid, Group, Text, ThemeIcon, Title} from "@mantine/core";
-import {Account} from "../../../../../../types.ts";
-import paymentClasses from "./PaymentSettings.module.scss";
-import classes from "../../ManageAccount.module.scss";
-import {useEffect, useState} from "react";
-import {IconAlertCircle, IconBrandStripe, IconCheck, IconExternalLink} from '@tabler/icons-react';
-import {formatCurrency} from "../../../../../../utilites/currency.ts";
-import {showSuccess} from "../../../../../../utilites/notifications.tsx";
+import { t } from "@lingui/macro";
+import { Anchor, Button, Grid, Group, Text, ThemeIcon, Title } from "@mantine/core";
+import { IconAlertCircle, IconBrandStripe, IconCheck, IconExternalLink } from '@tabler/icons-react';
+import { useEffect, useState } from "react";
+import { useCreateOrGetStripeConnectDetails } from "../../../../../../queries/useCreateOrGetStripeConnectDetails.ts";
+import { useGetAccount } from "../../../../../../queries/useGetAccount.ts";
+import { Account } from "../../../../../../types.ts";
 import { getConfig } from "../../../../../../utilites/config.ts";
+import { formatCurrency } from "../../../../../../utilites/currency.ts";
+import { showSuccess } from "../../../../../../utilites/notifications.tsx";
+import { Card } from "../../../../../common/Card";
+import { HeadingCard } from "../../../../../common/HeadingCard";
+import { LoadingMask } from "../../../../../common/LoadingMask";
+import classes from "../../ManageAccount.module.scss";
+import paymentClasses from "./PaymentSettings.module.scss";
 
 interface FeePlanDisplayProps {
     configuration?: {
@@ -41,7 +41,7 @@ const FeePlanDisplay = ({configuration}: FeePlanDisplayProps) => {
             <Title mb={10} order={3}>{t`Platform Fees`}</Title>
 
             <Text size="sm" c="dimmed" mb="lg">
-                {getConfig("VITE_APP_NAME", "Hi.Events")} charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction.
+                {getConfig("VITE_APP_NAME", "MasjidFlow")} charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction.
             </Text>
 
             <Card variant={'lightGray'}>

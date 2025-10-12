@@ -1,17 +1,10 @@
-import {Modal} from "../../common/Modal";
-import {GenericModalProps, ProductCategory, ProductType} from "../../../types.ts";
-import {Button} from "../../common/Button";
-import {useNavigate, useParams} from "react-router";
-import {useFormErrorResponseHandler} from "../../../hooks/useFormErrorResponseHandler.tsx";
-import {useForm} from "@mantine/form";
-import {LoadingOverlay, NumberInput, Select, Switch, TextInput} from "@mantine/core";
-import {useGetEvent} from "../../../queries/useGetEvent.ts";
-import {CreateAttendeeRequest} from "../../../api/attendee.client.ts";
-import {useCreateAttendee} from "../../../mutations/useCreateAttendee.ts";
-import {showSuccess} from "../../../utilites/notifications.tsx";
-import {t, Trans} from "@lingui/macro";
-import {useEffect} from "react";
-import {InputGroup} from "../../common/InputGroup";
+import { t, Trans } from "@lingui/macro";
+import { LoadingOverlay, NumberInput, Select, Switch, TextInput } from "@mantine/core";
+import { useForm } from "@mantine/form";
+import { useEffect } from "react";
+import { useNavigate, useParams } from "react-router";
+import { CreateAttendeeRequest } from "../../../api/attendee.client.ts";
+import { useFormErrorResponseHandler } from "../../../hooks/useFormErrorResponseHandler.tsx";
 import {
     getClientLocale,
     getLocaleName,
@@ -19,8 +12,15 @@ import {
     localeToNameMap,
     SupportedLocales
 } from "../../../locales.ts";
-import {ProductSelector} from "../../common/ProductSelector";
-import {getProductsFromEvent} from "../../../utilites/helpers.ts";
+import { useCreateAttendee } from "../../../mutations/useCreateAttendee.ts";
+import { useGetEvent } from "../../../queries/useGetEvent.ts";
+import { GenericModalProps, ProductCategory, ProductType } from "../../../types.ts";
+import { getProductsFromEvent } from "../../../utilites/helpers.ts";
+import { showSuccess } from "../../../utilites/notifications.tsx";
+import { Button } from "../../common/Button";
+import { InputGroup } from "../../common/InputGroup";
+import { Modal } from "../../common/Modal";
+import { ProductSelector } from "../../common/ProductSelector";
 
 export const CreateAttendeeModal = ({onClose}: GenericModalProps) => {
     const {eventId} = useParams();
@@ -116,21 +116,21 @@ export const CreateAttendeeModal = ({onClose}: GenericModalProps) => {
                     <TextInput
                         {...form.getInputProps('first_name')}
                         label={t`First name`}
-                        placeholder={t`Patrick`}
+                        placeholder={t`Ali`}
                         required
                     />
 
                     <TextInput
                         {...form.getInputProps('last_name')}
                         label={t`Last name`}
-                        placeholder={t`Johnson`}
+                        placeholder={t`El-Mashry`}
                         required
                     />
                 </InputGroup>
                 <TextInput
                     {...form.getInputProps('email')}
                     label={t`Email address`}
-                    placeholder={t`patrick@acme.com`}
+                    placeholder={t`ali@acme.com`}
                     required
                 />
 

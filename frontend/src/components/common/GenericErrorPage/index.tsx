@@ -1,10 +1,10 @@
+import { Box, Button, Container, Image, rem, Stack, Text, Title } from '@mantine/core';
+import { IconHome } from '@tabler/icons-react';
 import React from 'react';
-import {Box, Button, Container, Image, rem, Stack, Text, Title} from '@mantine/core';
-import {IconHome} from '@tabler/icons-react';
+import { Helmet } from "react-helmet-async";
+import { getConfig } from "../../../utilites/config.ts";
+import { PoweredByFooter } from "../PoweredByFooter";
 import classes from './GenericErrorPage.module.scss';
-import {PoweredByFooter} from "../PoweredByFooter";
-import {Helmet} from "react-helmet-async";
-import {getConfig} from "../../../utilites/config.ts";
 
 interface GenericErrorPageProps {
     title: string;
@@ -47,8 +47,8 @@ export const GenericErrorPage: React.FC<GenericErrorPageProps> = ({
                     <Stack gap="xl" align="center">
 
                         <Image
-                            src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.svg")}
-                            alt={getConfig("VITE_APP_NAME", "Hi.Events") + " Logo"}
+                            src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.png")}
+                            alt={getConfig("VITE_APP_NAME", "MasjidFlow") + " Logo"}
                             w={rem(140)}
                             h="auto"
                             fit="contain"

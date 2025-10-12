@@ -3169,7 +3169,7 @@ msgid "Hi {0} 👋"
 msgstr "Hallo {0} 👋"
 
 #: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:43
-#~ msgid "Hi.Events charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction."
+#~ msgid "MasjidFlow charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction."
 #~ msgstr "Hi.Events erhebt Plattformgebühren zur Wartung und Verbesserung unserer Dienste. Diese Gebühren werden automatisch von jeder Transaktion abgezogen."
 
 #: src/components/modals/DuplicateEventModal/index.tsx:108
@@ -6157,11 +6157,11 @@ msgstr "Suite 100"
 #: src/components/modals/CreateEventModal/index.tsx:177
 #: src/components/modals/DuplicateEventModal/index.tsx:108
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:76
-msgid "Summer Music Festival {0}"
+msgid "Eid Celebrations {0}"
 msgstr "Sommermusikfestival {0}"
 
 #: src/components/routes/welcome/index.tsx:331
-msgid "Summer Music Festival 2025"
+msgid "Eid Celebrations 2025"
 msgstr "Sommer Musik Festival 2025"
 
 #: src/components/routes/organizer/OrganizerHomepageDesigner/index.tsx:69

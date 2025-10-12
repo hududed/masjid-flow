@@ -1,8 +1,8 @@
-import {t} from "@lingui/macro";
-import classes from "./FloatingPoweredBy.module.scss";
+import { t } from "@lingui/macro";
 import classNames from "classnames";
 import React from "react";
-import {iHavePurchasedALicence, isHiEvents} from "../../../utilites/helpers.ts";
+import { iHavePurchasedALicence, isHiEvents } from "../../../utilites/helpers.ts";
+import classes from "./FloatingPoweredBy.module.scss";
 
 /**
  * (c) Hi.Events Ltd 2025
@@ -38,7 +38,7 @@ export const PoweredByFooter = (props: React.DetailedHTMLProps<React.HTMLAttribu
             <a href="https://hi.events?utm_source=app-powered-by-footer"
                target="_blank"
                title={'Effortlessly manage events and sell tickets online with Hi.Events'}>
-                Hi.Events
+                MasjidFlow
             </a> 🚀
         </>
     );

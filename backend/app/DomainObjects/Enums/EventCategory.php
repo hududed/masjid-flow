@@ -12,10 +12,10 @@ enum EventCategory: string
     case CHARITY = 'CHARITY';
 
     // Creative & Culture
-    case MUSIC = 'MUSIC';
+    // case MUSIC = 'MUSIC';
     case ART = 'ART';
-    case COMEDY = 'COMEDY';
-    case THEATER = 'THEATER';
+    // case COMEDY = 'COMEDY';
+    // case THEATER = 'THEATER';
 
     // Professional & Learning
     case BUSINESS = 'BUSINESS';
@@ -26,7 +26,7 @@ enum EventCategory: string
     // Leisure & Nightlife
     case SPORTS = 'SPORTS';
     case FESTIVAL = 'FESTIVAL';
-    case NIGHTLIFE = 'NIGHTLIFE';
+    // case NIGHTLIFE = 'NIGHTLIFE';
 
     // Catch-all
     case OTHER = 'OTHER';
@@ -37,17 +37,17 @@ enum EventCategory: string
             self::SOCIAL => __('Social'),
             self::FOOD_DRINK => __('Food & Drink'),
             self::CHARITY => __('Charity'),
-            self::MUSIC => __('Music'),
+            // self::MUSIC => __('Music'),
             self::ART => __('Art'),
-            self::COMEDY => __('Comedy'),
-            self::THEATER => __('Theater'),
+            // self::COMEDY => __('Comedy'),
+            // self::THEATER => __('Theater'),
             self::BUSINESS => __('Business'),
             self::TECH => __('Tech'),
             self::EDUCATION => __('Education'),
             self::WORKSHOP => __('Workshop'),
             self::SPORTS => __('Sports'),
             self::FESTIVAL => __('Festival'),
-            self::NIGHTLIFE => __('Nightlife'),
+            // self::NIGHTLIFE => __('Nightlife'),
             self::OTHER => __('Other'),
         };
     }
@@ -58,17 +58,17 @@ enum EventCategory: string
             self::SOCIAL => '🤝',
             self::FOOD_DRINK => '🍽️',
             self::CHARITY => '🎗️',
-            self::MUSIC => '🎵',
+            // self::MUSIC => '🎵',
             self::ART => '🎨',
-            self::COMEDY => '😂',
-            self::THEATER => '🎭',
+            // self::COMEDY => '😂',
+            // self::THEATER => '🎭',
             self::BUSINESS => '💼',
             self::TECH => '💻',
             self::EDUCATION => '📚',
             self::WORKSHOP => '🛠️',
             self::SPORTS => '⚽',
             self::FESTIVAL => '🎉',
-            self::NIGHTLIFE => '🪩',
+            // self::NIGHTLIFE => '🪩',
             self::OTHER => '📝',
         };
     }

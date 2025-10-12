@@ -3167,7 +3167,7 @@ msgid "Hi {0} 👋"
 msgstr "你好 {0} 👋"
 
 #: src/components/routes/account/ManageAccount/sections/PaymentSettings/index.tsx:43
-#~ msgid "Hi.Events charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction."
+#~ msgid "MasjidFlow charges platform fees to maintain and improve our services. These fees are automatically deducted from each transaction."
 #~ msgstr "Hi.Events 收取平台費用以維護和改進我們的服務。這些費用會自動從每筆交易中扣除。"
 
 #: src/components/modals/DuplicateEventModal/index.tsx:108
@@ -6155,11 +6155,11 @@ msgstr "100 號套房"
 #: src/components/modals/CreateEventModal/index.tsx:177
 #: src/components/modals/DuplicateEventModal/index.tsx:108
 #: src/components/routes/event/Settings/Sections/EventDetailsForm/index.tsx:76
-msgid "Summer Music Festival {0}"
+msgid "Eid Celebrations {0}"
 msgstr "夏日音樂節 {0}"
 
 #: src/components/routes/welcome/index.tsx:331
-msgid "Summer Music Festival 2025"
+msgid "Eid Celebrations 2025"
 msgstr "2025夏季音樂節"
 
 #: src/components/routes/organizer/OrganizerHomepageDesigner/index.tsx:69

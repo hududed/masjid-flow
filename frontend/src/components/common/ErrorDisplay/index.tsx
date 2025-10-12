@@ -1,11 +1,11 @@
-import {t} from '@lingui/macro';
-import {Box, Button, Container, Image, rem, Stack, Text, Title} from '@mantine/core';
-import {IconHome} from '@tabler/icons-react';
+import { t } from '@lingui/macro';
+import { Box, Button, Container, Image, rem, Stack, Text, Title } from '@mantine/core';
+import { IconHome } from '@tabler/icons-react';
+import { Helmet } from "react-helmet-async";
+import { NavLink, useRouteError } from "react-router";
+import { getConfig } from '../../../utilites/config';
+import { PoweredByFooter } from "../PoweredByFooter";
 import classes from './ErrorDisplay.module.scss';
-import {Helmet} from "react-helmet-async";
-import {NavLink, useRouteError} from "react-router";
-import {PoweredByFooter} from "../PoweredByFooter";
-import {getConfig} from '../../../utilites/config';
 
 export const ErrorDisplay = () => {
     const error = useRouteError() as any;
@@ -40,8 +40,8 @@ export const ErrorDisplay = () => {
                 <Container size="md" className={classes.root}>
                     <Stack gap="xl" align="center">
                         <Image
-                            src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.svg")}
-                            alt={getConfig("VITE_APP_NAME", "Hi.Events") + " Logo"}
+                            src={getConfig("VITE_APP_LOGO_DARK", "/logo-dark.png")}
+                            alt={getConfig("VITE_APP_NAME", "MasjidFlow") + " Logo"}
                             w={rem(140)}
                             h="auto"
                             fit="contain"

@@ -1,21 +1,21 @@
-import {t} from "@lingui/macro";
-import {Button, Select, TextInput} from "@mantine/core";
-import {useForm} from "@mantine/form";
-import {useParams} from "react-router";
-import {useGetEvent} from "../../../../../../queries/useGetEvent.ts";
-import {useEffect} from "react";
-import {useUpdateEvent} from "../../../../../../mutations/useUpdateEvent.ts";
-import {Event} from "../../../../../../types.ts";
-import {InputGroup} from "../../../../../common/InputGroup";
-import {Card} from "../../../../../common/Card";
-import {Editor} from "../../../../../common/Editor";
-import {utcToTz} from "../../../../../../utilites/dates.ts";
-import {showSuccess} from "../../../../../../utilites/notifications.tsx";
-import {useFormErrorResponseHandler} from "../../../../../../hooks/useFormErrorResponseHandler.tsx";
-import {currenciesMap} from "../../../../../../../data/currencies.ts";
-import {timezones} from "../../../../../../../data/timezones.ts";
-import {HeadingWithDescription} from "../../../../../common/Card/CardHeading";
-import {EventCategories} from "../../../../../../constants/eventCategories.ts";
+import { t } from "@lingui/macro";
+import { Button, Select, TextInput } from "@mantine/core";
+import { useForm } from "@mantine/form";
+import { useEffect } from "react";
+import { useParams } from "react-router";
+import { currenciesMap } from "../../../../../../../data/currencies.ts";
+import { timezones } from "../../../../../../../data/timezones.ts";
+import { EventCategories } from "../../../../../../constants/eventCategories.ts";
+import { useFormErrorResponseHandler } from "../../../../../../hooks/useFormErrorResponseHandler.tsx";
+import { useUpdateEvent } from "../../../../../../mutations/useUpdateEvent.ts";
+import { useGetEvent } from "../../../../../../queries/useGetEvent.ts";
+import { Event } from "../../../../../../types.ts";
+import { utcToTz } from "../../../../../../utilites/dates.ts";
+import { showSuccess } from "../../../../../../utilites/notifications.tsx";
+import { Card } from "../../../../../common/Card";
+import { HeadingWithDescription } from "../../../../../common/Card/CardHeading";
+import { Editor } from "../../../../../common/Editor";
+import { InputGroup } from "../../../../../common/InputGroup";
 
 export const EventDetailsForm = () => {
     const {eventId} = useParams();
@@ -73,7 +73,7 @@ export const EventDetailsForm = () => {
                     <TextInput
                         {...form.getInputProps('title')}
                         label={t`Name`}
-                        placeholder={t`Summer Music Festival ${new Date().getFullYear()}`}
+                        placeholder={t`Eid Celebrations ${new Date().getFullYear()}`}
                         required
                     />
                     

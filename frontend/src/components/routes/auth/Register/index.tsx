@@ -1,18 +1,15 @@
-import {Button, PasswordInput, SimpleGrid, TextInput} from "@mantine/core";
-import {hasLength, isEmail, matchesField, useForm} from "@mantine/form";
-import {RegisterAccountRequest} from "../../../../types.ts";
-import {useFormErrorResponseHandler} from "../../../../hooks/useFormErrorResponseHandler.tsx";
-import {useRegisterAccount} from "../../../../mutations/useRegisterAccount.ts";
-import {NavLink, useLocation, useNavigate} from "react-router";
-import {t, Trans} from "@lingui/macro";
-import {InputGroup} from "../../../common/InputGroup";
-import {Card} from "../../../common/Card";
-import classes from "./Register.module.scss";
-import {getClientLocale} from "../../../../locales.ts";
-import React, {useEffect} from "react";
-import {getUserCurrency} from "../../../../utilites/currency.ts";
-import {IconLock, IconMail} from "@tabler/icons-react";
+import { t, Trans } from "@lingui/macro";
+import { Button, PasswordInput, SimpleGrid, TextInput } from "@mantine/core";
+import { hasLength, isEmail, matchesField, useForm } from "@mantine/form";
+import { useEffect } from "react";
+import { NavLink, useLocation, useNavigate } from "react-router";
+import { useFormErrorResponseHandler } from "../../../../hooks/useFormErrorResponseHandler.tsx";
+import { getClientLocale } from "../../../../locales.ts";
+import { useRegisterAccount } from "../../../../mutations/useRegisterAccount.ts";
+import { RegisterAccountRequest } from "../../../../types.ts";
 import { getConfig } from "../../../../utilites/config.ts";
+import { getUserCurrency } from "../../../../utilites/currency.ts";
+import classes from "./Register.module.scss";
 
 export const Register = () => {
     const navigate = useNavigate();
@@ -65,7 +62,7 @@ export const Register = () => {
     return (
         <>
             <header className={classes.header}>
-                <h2>{t`Welcome to ${getConfig("VITE_APP_NAME", "Hi.Events")} 👋`}</h2>
+                <h2>{t`Welcome to ${getConfig("VITE_APP_NAME", "MasjidFlow")} 👋`}</h2>
                 <p>
                     <Trans>
                         Create an account or <NavLink to={'/auth/login'}>

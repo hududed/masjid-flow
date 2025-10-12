@@ -1,19 +1,19 @@
-import {t} from "@lingui/macro";
-import {EventDuplicatePayload, GenericModalProps, IdParam} from "../../../types.ts";
-import {Button, Switch, TextInput, Group, ActionIcon, Tooltip, Grid} from "@mantine/core";
-import {Modal} from "../../common/Modal";
-import {useForm} from "@mantine/form";
-import {useDuplicateEvent} from "../../../mutations/useDuplicateEvent.ts";
-import {Editor} from "../../common/Editor";
-import {InputGroup} from "../../common/InputGroup";
-import {useGetEvent} from "../../../queries/useGetEvent.ts";
-import {useNavigate} from "react-router";
-import {useEffect} from "react";
-import {utcToTz} from "../../../utilites/dates.ts";
-import {showSuccess} from "../../../utilites/notifications.tsx";
-import {useFormErrorResponseHandler} from "../../../hooks/useFormErrorResponseHandler.tsx";
-import {Card} from "../../common/Card";
-import {IconCheckbox, IconSquare} from "@tabler/icons-react";
+import { t } from "@lingui/macro";
+import { ActionIcon, Button, Grid, Group, Switch, TextInput, Tooltip } from "@mantine/core";
+import { useForm } from "@mantine/form";
+import { IconCheckbox, IconSquare } from "@tabler/icons-react";
+import { useEffect } from "react";
+import { useNavigate } from "react-router";
+import { useFormErrorResponseHandler } from "../../../hooks/useFormErrorResponseHandler.tsx";
+import { useDuplicateEvent } from "../../../mutations/useDuplicateEvent.ts";
+import { useGetEvent } from "../../../queries/useGetEvent.ts";
+import { EventDuplicatePayload, GenericModalProps, IdParam } from "../../../types.ts";
+import { utcToTz } from "../../../utilites/dates.ts";
+import { showSuccess } from "../../../utilites/notifications.tsx";
+import { Card } from "../../common/Card";
+import { Editor } from "../../common/Editor";
+import { InputGroup } from "../../common/InputGroup";
+import { Modal } from "../../common/Modal";
 
 interface DuplicateEventModalProps extends GenericModalProps {
     eventId: IdParam;
@@ -105,7 +105,7 @@ export const DuplicateEventModal = ({onClose, eventId}: DuplicateEventModalProps
                     <TextInput
                         {...form.getInputProps('title')}
                         label={t`Name`}
-                        placeholder={t`Summer Music Festival ${new Date().getFullYear()}`}
+                        placeholder={t`Eid Celebrations ${new Date().getFullYear()}`}
                         required
                     />
 
